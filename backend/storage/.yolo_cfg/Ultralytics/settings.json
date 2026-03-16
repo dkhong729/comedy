@@ -1,0 +1,21 @@
+{
+  "settings_version": "0.0.6",
+  "datasets_dir": "C:\\Users\\User\\OneDrive - NTHU\\\u684c\u9762\\new\\c_sad\\\u770b\u559c\u5287\\datasets",
+  "weights_dir": "weights",
+  "runs_dir": "runs",
+  "uuid": "d093d0a6333e621d92ac885f77f93e2c467e3c66db507a243ec3f41172c0834c",
+  "sync": true,
+  "api_key": "",
+  "openai_api_key": "",
+  "clearml": true,
+  "comet": true,
+  "dvc": true,
+  "hub": true,
+  "mlflow": true,
+  "neptune": true,
+  "raytune": true,
+  "tensorboard": false,
+  "wandb": false,
+  "vscode_msg": true,
+  "openvino_msg": true
+}

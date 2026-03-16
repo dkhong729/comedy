@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+backend/storage/snapshots/*
+!backend/storage/snapshots/.gitkeep
+backend/storage/.DS_Store
+backend/*.db
+*.MOV
+legacy_old/
